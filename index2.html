@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Page</title>
+    <style>
+        body {
+            background-image: url(CoffeeBean.jpg);
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            width: 350px;
+            margin: 80px auto;
+            padding: 25px;
+            background-color: beige;
+            border-radius: 8px;
+        }
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        textarea {
+            resize: none;
+            height: 80px;
+        }
+        button {
+            width: 100%;
+            margin-top: 20px;
+            padding: 10px;
+            background-color: #402814;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: brown;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 style="text-align: center;"><i><b>COFFEE HOUSE</b></i></h1>
+        <h2 style="text-align: center;">Find Your Perfect Morning Ritual</h2>
+        <h4 style="text-align: center;">Tell us how you brew,
+        and we’ll send you a personalized guide and 15% off your first bag.</h4>
+        <form>
+            <label>Name</label>
+            <input type="text" placeholder="Enter your name">
+            <label>Email</label>
+            <input type="email" placeholder="Enter your email">
+            <label>Brew Method</label>
+            <textarea placeholder="How do you brew? (Options: Pour Over, Espresso, French Press, Cold Brew, Drip)"></textarea>
+            <label>Flavor Preference</label>
+            <textarea placeholder="What notes do you love? (Options: Nutty/Chocolate, Bright/Fruit, Bold/Dark, Floral)"></textarea>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</body>
+</html>
